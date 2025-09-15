@@ -1,0 +1,21 @@
+# 🌸 Iris Flower Classification 🌸
+
+This is a simple **Machine Learning project** using the **Iris dataset**.  
+It classifies flowers into three types:
+- Setosa
+- Versicolor
+- Virginica
+
+## 🔧 Technologies Used
+- Python
+- Scikit-learn
+- Pandas
+
+## 📊 Model
+Algorithm: Random Forest Classifier  
+Accuracy: ~96-100%
+
+## 🚀 How to Run
+1. Install dependencies:
+   ```bash
+   pip install pandas scikit-learn
